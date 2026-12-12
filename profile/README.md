@@ -14,13 +14,6 @@
 
 <br>
 
-### Open source
-
-| Project | What it does | Get started |
-| :--- | :--- | :--- |
-| [**adkit**](https://github.com/matrix-ai-labs/adkit) | Modular rewarded-video ad mediation for Flutter, with GDT, CSJ, and Kuaishou adapters. | [`pub.dev/packages/adkit`](https://pub.dev/packages/adkit) |
-| [**agent-skills**](https://github.com/matrix-ai-labs/agent-skills) | Engineering-grade Agent Skills for Antigravity, Claude Code, Cursor, and more. | `npx skills add matrix-ai-labs/agent-skills` |
-
 ### Get involved
 
 Issues and pull requests are welcome. Start with our [contributing guide](https://github.com/matrix-ai-labs/.github/blob/main/CONTRIBUTING.md),
